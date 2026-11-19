@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<script> if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('/sw.js'); }); } </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مسجدِ مصطفیٰ ﷺ و مرکزی امام بارگاہ</title>
+<style>
+  * { box-sizing: border-box; }
+  body { 
+    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaleeq Urdu', serif; 
+    margin: 0; padding: 0 0 80px 0; 
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #ffffff; min-height: 100vh; 
+  }
+
+  @keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .header-section {
+    background: #000428;
+    padding: 20px 10px;
+    text-align: center;
+    direction: rtl;
+    border-bottom: 5px solid #d4af37;
+  }
+
+  .header-banner-container {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .header-banner-container img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+    border: 3px solid #d4af37;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  }
+
+  .button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    max-width: 520px;
+    margin: 35px auto;
+    padding: 0 20px;
+    direction: ltr;
+  }
+
+  .button-container button {
+    width: 100%;
+    padding: 18px 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(135deg, #000428, #004e92);
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    transition: all 0.25s ease;
+  }
+
+  .button-container button:hover {
+    background: linear-gradient(135deg, #d4af37, #f5e6a3);
+    color: #000428;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+  }
+
+  .button-container button:active {
+    transform: translateY(0);
+  }
+
+  /* نیٹلی فائی کا بیج چھپانے کے لیے کوڈ */
+  .netlify-badge { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="header-section">
+  <div class="header-banner-container">
+    <img src="https://i.postimg.cc/85mmSq8h/1000731302.jpg" alt="مسجدِ مصطفیٰ بینر">
+  </div>
+</div>
+
+<main class="button-container">
+  <button onclick="window.location.href='https://forms.cloud.microsoft/r/HQA3Qv1ZS3'">Monthly Expenses Form</button>
+  <button onclick="window.location.href='https://forms.cloud.microsoft/r/ejD50cyzq4'">Maintenance Form</button>
+  <button onclick="window.location.href='https://forms.cloud.microsoft/r/4reA8dxz3h'">Events / Programs Expenses Form</button>
+  <button onclick="window.location.href='https://forms.cloud.microsoft/r/keESJKRpu2'">Purchasing Items Form</button>
+  <button onclick="window.location.href='https://forms.cloud.microsoft/r/GD4KQZ0QuY'">Miscellaneous Form</button>
+</main>
+
+</body>
+</html>
